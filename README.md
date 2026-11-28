@@ -17,11 +17,9 @@
 
 ## Sobre mim
 
-Sou **desenvolvedor full stack** com atuação em sistemas corporativos. Trabalho no time de tecnologia de uma organização do terceiro setor, onde desenvolvo e mantenho as aplicações que sustentam processos financeiros, contábeis e de RH, incluindo as ferramentas em **VBA/Access**, sistemas legados da organização que continuam essenciais para a operação.
+Sou **desenvolvedor Full Stack**, atualmente trabalhando em uma empresa do terceito setor, com experiência no desenvolvimento e manutenção de sistemas corporativos e soluções que apoiam processos financeiros, contábeis e de RH. Atuo com C#, .NET, **VBA/Access**, HTML, CSS, JavaScript, SQL Server e MySQL, além de infraestrutura, servidores Windows e containers.
 
-Atuo em toda a pilha: **back-end** em C# e .NET, **front-end** com HTML, CSS e JavaScript, **banco de dados** em SQL Server e MySQL, e a camada de **infraestrutura** onde tudo roda (servidores Windows, Terminal Server, containers). Isso me permite entregar a solução inteira, do levantamento do requisito a entrega final.
-
-Complemento o desenvolvimento com **dados e BI**, **automação de processos** e **IA aplicada**, sempre com foco em reduzir esforço operacional e dar mais controle ao negócio.
+Também trabalho com dados e BI, automação de processos e Inteligência Artificial aplicada, buscando otimizar operações e gerar eficiência para o negócio. Complemento minha atuação ministrando formações e capacitações em Tecnologia da Informação para os colaboradores da organização, promovendo o uso seguro e eficiente das ferramentas e soluções tecnológicas.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,30:00bfbf,70:1e90ff,100:0f2027&height=3" />
 
