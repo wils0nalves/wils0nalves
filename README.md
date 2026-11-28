@@ -19,7 +19,7 @@
 
 Sou **desenvolvedor full stack** com atuação em sistemas corporativos. Trabalho no time de tecnologia de uma organização do terceiro setor, onde desenvolvo e mantenho as aplicações que sustentam processos financeiros, contábeis e de RH, incluindo as ferramentas em **VBA/Access**, sistemas legados da organização que continuam essenciais para a operação.
 
-Atuo em toda a pilha: **back-end** em C# e .NET, **front-end** com HTML, CSS e JavaScript, **banco de dados** em SQL Server e Azure SQL, e a camada de **infraestrutura** onde tudo roda (servidores Windows, Terminal Server, containers). Isso me permite entregar a solução inteira, do levantamento do requisito ao deploy, sem depender de handoffs entre times.
+Atuo em toda a pilha: **back-end** em C# e .NET, **front-end** com HTML, CSS e JavaScript, **banco de dados** em SQL Server e Azure SQL, e a camada de **infraestrutura** onde tudo roda (servidores Windows, Terminal Server, containers). Isso me permite entregar a solução inteira, do levantamento do requisito a entrega final.
 
 Complemento o desenvolvimento com **dados e BI**, **automação de processos** e **IA aplicada**, sempre com foco em reduzir esforço operacional e dar mais controle ao negócio.
 
