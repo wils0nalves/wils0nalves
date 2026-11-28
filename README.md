@@ -19,7 +19,7 @@
 
 Sou **desenvolvedor full stack** com atuação em sistemas corporativos. Trabalho no time de tecnologia de uma organização do terceiro setor, onde desenvolvo e mantenho as aplicações que sustentam processos financeiros, contábeis e de RH, incluindo as ferramentas em **VBA/Access**, sistemas legados da organização que continuam essenciais para a operação.
 
-Atuo em toda a pilha: **back-end** em C# e .NET, **front-end** com HTML, CSS e JavaScript, **banco de dados** em SQL Server e Azure SQL, e a camada de **infraestrutura** onde tudo roda (servidores Windows, Terminal Server, containers). Isso me permite entregar a solução inteira, do levantamento do requisito a entrega final.
+Atuo em toda a pilha: **back-end** em C# e .NET, **front-end** com HTML, CSS e JavaScript, **banco de dados** em SQL Server e MySQL, e a camada de **infraestrutura** onde tudo roda (servidores Windows, Terminal Server, containers). Isso me permite entregar a solução inteira, do levantamento do requisito a entrega final.
 
 Complemento o desenvolvimento com **dados e BI**, **automação de processos** e **IA aplicada**, sempre com foco em reduzir esforço operacional e dar mais controle ao negócio.
 
@@ -52,7 +52,6 @@ A organização mantém sistemas legados em **Access/VBA** que sustentam process
 
 - Executável em **Python** que dispara e-mails com **anexo (PDF)** a partir dos sistemas em VBA
 - Integrado aos fluxos de **aprovação** e de **análise contábil em lote**
-- Validação para **nunca enviar e-mail sem anexo**, tratamento de falhas e gestão das credenciais da conta de serviço
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,30:00bfbf,70:1e90ff,100:0f2027&height=3" />
 
